@@ -32,6 +32,8 @@ git ls-files -z photos | xargs -0 -I{} cp {} "dist/$folder/"
 cp CREDITS.md LICENSE "dist/$folder/"
 (cd dist && zip -q -X -r "$zip_name" "$folder")
 echo "built dist/$zip_name ($(du -h "dist/$zip_name" | cut -f1))"
+sha256=$(shasum -a 256 "dist/$zip_name" | cut -d' ' -f1)
+echo "for Apertrust's samples module: number $version, sha256 $sha256"
 
 [ "$zip_only" = --zip-only ] && exit 0
 

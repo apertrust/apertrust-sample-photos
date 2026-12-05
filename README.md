@@ -44,7 +44,7 @@ The rest of this repository is under CC BY-SA 4.0 as well.
 
 A release, `photos-1` and on, is the set as one version of Apertrust and its Guide expect it. A released photo never changes: adding, removing or replacing one makes a new release.
 
-Apertrust's Help › Get Sample Photos… downloads the latest release, so its sidecars stay in an edit format the latest released Apertrust reads: an older Apertrust opens a newer one's edit for viewing only.
+Each version of Apertrust names the release its Help › Get Sample Photos… downloads, by its number and its zip's SHA-256, which `tools/release.sh` prints. A new release reaches Apertrust in a commit changing the two, once its edits look right in that build; an Apertrust already released keeps its own.
 
 To make one, commit and push the change to `main`, then run `tools/release.sh photos-N` with the next number. It builds `dist/Apertrust-Sample-Photos-N.zip`, tags `main` and publishes the release with the zip attached (it needs `zip`, and `gh` signed in). `tools/release.sh photos-N --zip-only` only builds the zip.
 
