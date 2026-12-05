@@ -6,7 +6,7 @@ Each photo is good for learning something: a sunlit window in a dark room, a col
 
 ## Getting them
 
-Download `Apertrust-Sample-Photos.zip` from the [latest release](https://github.com/apertrust/apertrust-sample-photos/releases/latest), unzip it, and open the Apertrust Sample Photos folder in Apertrust. The folder holds the photos with their edits, `CREDITS.md` and `LICENSE`.
+Download `Apertrust-Sample-Photos-N.zip` from the [latest release](https://github.com/apertrust/apertrust-sample-photos/releases/latest), unzip it, and open the Apertrust Sample Photos folder in Apertrust. The folder holds the photos with their edits, `CREDITS.md` and `LICENSE`.
 
 ## What's here
 
@@ -44,6 +44,6 @@ The rest of this repository is under CC BY-SA 4.0 as well.
 
 A release, `photos-1` and on, is the set as one version of Apertrust and its Guide expect it. A released photo never changes: adding, removing or replacing one makes a new release.
 
-To make one, commit and push the change to `main`, then run `tools/release.sh photos-N` with the next number. It builds `dist/Apertrust-Sample-Photos.zip`, tags `main` and publishes the release with the zip attached (it needs `zip`, and `gh` signed in). `tools/release.sh --zip-only` only builds the zip.
+To make one, commit and push the change to `main`, then run `tools/release.sh photos-N` with the next number. It builds `dist/Apertrust-Sample-Photos-N.zip`, tags `main` and publishes the release with the zip attached (it needs `zip`, and `gh` signed in). `tools/release.sh photos-N --zip-only` only builds the zip.
 
 A photo joins the set only when its author stated CC0, CC BY or CC BY-SA in the post itself, and Apertrust decodes it.
