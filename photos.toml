@@ -1,0 +1,204 @@
+# The sample photos, one [[photo]] each: its file in photos/, named as its camera
+# names its files, without underscores and with its extension in capitals (where
+# the author posted it under another name, the posted name in posted_as); its size
+# in bytes and SHA-256; the Play Raw post it comes from and the day it was
+# downloaded; its author as the post names them; its licence; the camera; what it
+# is good for learning; and, for a photo of a person, how the post shows they
+# agreed. Every file's content is as its author posted it; IMGP2593.PEF was posted
+# zipped and is here unzipped, unchanged.
+
+licence_url = "https://creativecommons.org/licenses/by-sa/4.0/"
+
+[[photo]]
+file = "IMG9028.CR3"
+posted_as = "IMG_9028.CR3"
+size = 17636901
+sha256 = "d0724a8bfc734e0ff45386f6f0e2e7e52ed5c9d1925a047c3c94ade73840febb"
+title = "Old Danish living room"
+post = "https://discuss.pixls.us/t/old-danish-living-room/59719"
+downloaded = 2026-11-14
+author = "dark_photon (Rafael)"
+licence = "CC BY-SA 4.0"
+camera = "Canon EOS RP"
+teaches = "High dynamic range, indoors"
+
+[[photo]]
+file = "DSC0535.NEF"
+posted_as = "DSC_0535.NEF"
+size = 22186749
+sha256 = "fdd35353e3cce05d247fd6348f2748b6c870731a195f09801a4b1b0ca7d0eabd"
+title = "Highlight reconstruction - hard edges"
+post = "https://discuss.pixls.us/t/highlight-reconstruction-hard-edges/55378"
+downloaded = 2026-11-14
+author = "Attila_Low"
+licence = "CC BY-SA 4.0"
+camera = "Nikon D3200"
+teaches = "Blown highlights"
+
+[[photo]]
+file = "DSC3697.NEF"
+posted_as = "DSC_3697.NEF"
+size = 27177612
+sha256 = "206ea5967e8256ced08e842500332192f94f4ed44e9f841e75352938881cad65"
+title = "Hot Bread - make your sandwich!"
+post = "https://discuss.pixls.us/t/hot-bread-make-your-sandwich/58701"
+downloaded = 2026-11-14
+author = "123sg (Steve)"
+licence = "CC BY-SA 4.0"
+camera = "Nikon D750"
+teaches = "Colour cast, tungsten"
+
+[[photo]]
+file = "DSC09071.ARW"
+posted_as = "261016_185832_DSC09071.ARW"
+size = 24840960
+sha256 = "6fed261ad86756abf0802d0a2178ba0ac85d45dd2f1780de13aa0bd3ea4e5486"
+title = "Mixed Lighting Mojo"
+post = "https://discuss.pixls.us/t/mixed-lighting-mojo/62207"
+downloaded = 2026-11-14
+author = "mino (Yannic)"
+licence = "CC BY-SA 4.0"
+camera = "Sony ILCE-7M3"
+teaches = "Mixed light"
+
+[[photo]]
+file = "IMG1907.CR3"
+posted_as = "IMG_1907.CR3"
+size = 36057642
+sha256 = "07f7975053b1e900ff36dfbb5004053f20502e3a970e1bb7de46002aa1562e06"
+title = "A horrible perspective"
+post = "https://discuss.pixls.us/t/a-horrible-perspective/53644"
+downloaded = 2026-11-14
+author = "Popanz (Uli)"
+licence = "CC BY-SA 4.0"
+camera = "Canon EOS 90D"
+teaches = "Perspective"
+
+[[photo]]
+file = "PC210169.ORF"
+size = 13929135
+sha256 = "43a8c4237da8fabbab0e7a74f534b20dc994c5597f34a7b80f5c9d617d062bdb"
+title = "[PlayRaw] Into the Fog"
+post = "https://discuss.pixls.us/t/playraw-into-the-fog/10760"
+downloaded = 2026-11-14
+author = "patdavid (Pat David)"
+licence = "CC BY-SA 4.0"
+camera = "Olympus E-M5"
+teaches = "Fog"
+
+[[photo]]
+file = "P6100017.ORF"
+size = 14049156
+sha256 = "782e1414eba442a9ff3feed615bdf537eb2ccb7a4d518d62546b1a0a9713616f"
+title = "Colourful umbrellas in the alley"
+post = "https://discuss.pixls.us/t/colourful-umbrellas-in-the-alley/59425"
+downloaded = 2026-11-14
+author = "F22"
+licence = "CC BY-SA 4.0"
+camera = "Olympus E-M10 Mark II"
+teaches = "Saturated colour"
+
+[[photo]]
+file = "DSC07592.ARW"
+size = 24804096
+sha256 = "5f700dbfbb67e9f1b78b08f02911986dfa4710d2873fb226155c7f8f6ab7feed"
+title = "Another colorful challenge"
+post = "https://discuss.pixls.us/t/another-colorful-challenge/58630"
+downloaded = 2026-11-14
+author = "gopal (Gopal Nayar)"
+licence = "CC BY-SA 4.0"
+camera = "Sony ILCE-7M3"
+teaches = "Saturated colour, wildlife"
+
+[[photo]]
+file = "DSCF8379.RAF"
+posted_as = "DSCF8379.raf"
+consent = "A self-portrait."
+size = 20942192
+sha256 = "d75f10c550d281e6fb9aa3b91c23a4b83ec8feafd2f10b3e37966e7c6e9c9049"
+title = "Playing with different light colors"
+post = "https://discuss.pixls.us/t/playing-with-different-light-colors/48178"
+downloaded = 2026-11-14
+author = "DanielLikesDT (Daniel)"
+licence = "CC BY-SA 4.0"
+camera = "Fujifilm X-S10"
+teaches = "Portrait, skin"
+
+[[photo]]
+file = "IMG0140.CR2"
+posted_as = "IMG_0140.CR2"
+size = 29755929
+sha256 = "0a332f71ea08382e55df17d4fffd288b01b7d9a84e976404c1c2929ea699af3d"
+title = "Steam Up. Mono conversion using darktable"
+post = "https://discuss.pixls.us/t/steam-up-mono-conversion-using-darktable/33065"
+downloaded = 2026-11-14
+author = "Brian_Innes (Brian Innes)"
+licence = "CC BY-SA 4.0"
+camera = "Canon EOS 750D"
+teaches = "Black and white"
+
+[[photo]]
+file = "IMGP2593.PEF"
+size = 10473035
+sha256 = "4a1dee0d52c9df63df9c38444f5adee9b0780d2dba1d0b7673142daec3db061f"
+title = "[PlayRaw] Oronsay Island, Skye"
+post = "https://discuss.pixls.us/t/playraw-oronsay-island-skye/5183"
+downloaded = 2026-11-14
+author = "Brian_Innes (Brian Innes)"
+licence = "CC BY-SA 4.0"
+camera = "Pentax K100D"
+teaches = "Moody, low contrast"
+
+[[photo]]
+file = "P1280191.ORF"
+size = 13582847
+sha256 = "b26c19af1ba1a6b417168308261c915ae92db6a1fcafb5ea6c1dffeef63b3194"
+title = "[PlayRaw] Mairi Further"
+post = "https://discuss.pixls.us/t/playraw-mairi-further/3515"
+downloaded = 2026-12-05
+author = "patdavid (Pat David)"
+licence = "CC BY-SA 4.0"
+camera = "Olympus E-M5"
+teaches = "Portrait, low key"
+consent = "A model shoot: the post names the model, Mairi."
+
+[[photo]]
+file = "DSF9520.RAF"
+posted_as = "_DSF9520.RAF"
+size = 50164736
+sha256 = "cb33384443cfa522d8063b4a0305eb749dbe19d88ea903226fc3c83107165f75"
+title = "Mask the model to change the background color"
+post = "https://discuss.pixls.us/t/mask-the-model-to-change-the-background-color/34810"
+downloaded = 2026-12-05
+author = "difrkaguilar (Franklin Aguilar Matos)"
+licence = "CC BY-SA 4.0"
+camera = "Fujifilm X-H1"
+teaches = "Portrait, studio light"
+consent = "A studio shoot with a model."
+
+[[photo]]
+file = "DSC5565.ARW"
+posted_as = "_DSC5565.ARW"
+size = 24870912
+sha256 = "3c4141424ae2a296f050a2ba34581c93eba5dcec9f3573e529c44362cbce9dd5"
+title = "summer portrait"
+post = "https://discuss.pixls.us/t/summer-portrait/14077"
+downloaded = 2026-12-05
+author = "fwolny"
+licence = "CC BY-SA 4.0"
+camera = "Sony ILCE-6000"
+teaches = "Portrait, backlit at golden hour"
+consent = "A portrait shoot: \"I was doing a portrait shooting\"."
+
+[[photo]]
+file = "DSC05065.ARW"
+size = 24890112
+sha256 = "0a0775e6f803329341b954fd4d0ed08d6cc71b3b226c34d0218865761e31f0d8"
+title = "Cinematic Portrait in Golden Hour"
+post = "https://discuss.pixls.us/t/cinematic-portrait-in-golden-hour/54881"
+downloaded = 2026-12-05
+author = "pu.photograph (Hung Pham)"
+licence = "CC BY-SA 4.0"
+camera = "Sony ZV-E10"
+teaches = "Portrait, hard golden-hour sun"
+consent = "A shoot for the subject: \"Took this photo for a friend's formal shot\"."

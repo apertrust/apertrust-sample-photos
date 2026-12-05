@@ -1,0 +1,8 @@
+# Raw photos: binary, never diffed or merged as text.
+*.ARW binary
+*.CR2 binary
+*.CR3 binary
+*.NEF binary
+*.ORF binary
+*.PEF binary
+*.RAF binary
