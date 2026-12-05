@@ -35,7 +35,7 @@ echo "built dist/$zip_name ($(du -h "dist/$zip_name" | cut -f1))"
 
 [ "$zip_only" = --zip-only ] && exit 0
 
-git tag "$tag"
+git tag -a "$tag" -m "Sample photos $version"
 git push -q origin "$tag"
 count=$(git ls-files photos | grep -vc '\.apxmp$')
 gh release create "$tag" "dist/$zip_name" --verify-tag --title "Sample photos $version" \
