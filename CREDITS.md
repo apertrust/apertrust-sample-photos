@@ -19,5 +19,6 @@ Every photo here comes from [discuss.pixls.us](https://discuss.pixls.us)'s Play 
 | `DSF9520.RAF` | difrkaguilar (Franklin Aguilar Matos) | [Mask the model to change the background color](https://discuss.pixls.us/t/mask-the-model-to-change-the-background-color/34810) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | `DSC5565.ARW` | fwolny | [summer portrait](https://discuss.pixls.us/t/summer-portrait/14077) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | `DSC05065.ARW` | pu.photograph (Hung Pham) | [Cinematic Portrait in Golden Hour](https://discuss.pixls.us/t/cinematic-portrait-in-golden-hour/54881) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `PB010368.ORF` | jeremyrh | [Sunset problem - can I get the best of both worlds?](https://discuss.pixls.us/t/sunset-problem-can-i-get-the-best-of-both-worlds/54944) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 
 An edit, render or screenshot made from one of these photos is an adaptation of it: share it under CC BY-SA 4.0 too, crediting its author as above.

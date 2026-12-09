@@ -202,3 +202,16 @@ licence = "CC BY-SA 4.0"
 camera = "Sony ZV-E10"
 teaches = "Portrait, hard golden-hour sun"
 consent = "A shoot for the subject: \"Took this photo for a friend's formal shot\"."
+
+[[photo]]
+file = "PB010368.ORF"
+posted_as = "20251101_Zagoria_0368.ORF"
+size = 17788032
+sha256 = "ee4e4b845c705acab24610f9c640572d03dc7691af44b212cd043213950f9127"
+title = "Sunset problem - can I get the best of both worlds?"
+post = "https://discuss.pixls.us/t/sunset-problem-can-i-get-the-best-of-both-worlds/54944"
+downloaded = 2026-12-09
+author = "jeremyrh"
+licence = "CC BY-SA 4.0"
+camera = "OM System OM-1 Mark II"
+teaches = "Sunset, blown sun"
