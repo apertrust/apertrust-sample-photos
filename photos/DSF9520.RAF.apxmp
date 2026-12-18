@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Apertrust 0.0.0+1343~gc4547f2">
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Apertrust 0.0.0+2530~gad146fc">
  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   <rdf:Description rdf:about=""
     xmlns:apertrust="https://apertrust.org/ns/xmp/"
@@ -16,12 +16,12 @@
         apertrust:id="00000000"
         apertrust:number="0"
         apertrust:name=""
-        apertrust:end="dc911be8c3f08436">
+        apertrust:end="b6fafeba877df770">
        <apertrust:clocks>
         <rdf:Bag>
          <rdf:li>
           <rdf:Description
-            apertrust:when="2026-12-05T15:42:51.611Z"
+            apertrust:when="2026-12-18T13:18:01.430Z"
             apertrust:counter="0"
             apertrust:machine="9d8bccff"/>
          </rdf:li>
@@ -53,12 +53,12 @@
          <rdf:li>
           <rdf:Description
             apertrust:field="dc:creator"
-            apertrust:when="2026-12-05T15:27:49.675Z"
+            apertrust:when="2026-12-18T13:18:01.430Z"
             apertrust:counter="0"
             apertrust:machine="9d8bccff">
            <apertrust:value>
             <rdf:Seq>
-             <rdf:li>difrkaguilar (Franklin Aguilar Matos)</rdf:li>
+             <rdf:li>Franklin Aguilar Matos (difrkaguilar)</rdf:li>
             </rdf:Seq>
            </apertrust:value>
           </rdf:Description>
@@ -66,12 +66,12 @@
          <rdf:li>
           <rdf:Description
             apertrust:field="dc:rights"
-            apertrust:when="2026-12-05T15:27:49.675Z"
+            apertrust:when="2026-12-18T13:18:01.430Z"
             apertrust:counter="0"
             apertrust:machine="9d8bccff">
            <apertrust:value>
             <rdf:Alt>
-             <rdf:li xml:lang="x-default">© 2020 FRANKLIN AGUILAR MATOS. Licensed under CC BY-SA 4.0.</rdf:li>
+             <rdf:li xml:lang="x-default">© 2020 Franklin Aguilar Matos (difrkaguilar). Licensed under CC BY-SA 4.0.</rdf:li>
             </rdf:Alt>
            </apertrust:value>
           </rdf:Description>
@@ -222,7 +222,7 @@
              <rdf:li>
               <rdf:Description
                 apertrust:tool="white_balance"
-                apertrust:toolVersion="1"/>
+                apertrust:toolVersion="2"/>
              </rdf:li>
             </rdf:Seq>
            </apertrust:entries>
@@ -294,7 +294,7 @@
              <rdf:li>
               <rdf:Description
                 apertrust:tool="colour_calibration"
-                apertrust:toolVersion="1"/>
+                apertrust:toolVersion="2"/>
              </rdf:li>
             </rdf:Seq>
            </apertrust:entries>
@@ -331,7 +331,7 @@
              <rdf:li>
               <rdf:Description
                 apertrust:tool="colour_calibration"
-                apertrust:toolVersion="1"
+                apertrust:toolVersion="2"
                 apertrust:kept="light x y"
                 control:light="custom"
                 control:x="0.358"
@@ -377,7 +377,7 @@
              <rdf:li>
               <rdf:Description
                 apertrust:tool="colour_calibration"
-                apertrust:toolVersion="1"
+                apertrust:toolVersion="2"
                 apertrust:kept="light temperature x y"
                 control:light="black_body"
                 control:temperature="4400"
@@ -430,6 +430,445 @@
                 apertrust:enabled="true"
                 apertrust:kept="contrast"
                 control:contrast="10"/>
+             </rdf:li>
+            </rdf:Seq>
+           </apertrust:entries>
+          </rdf:Description>
+         </rdf:li>
+         <rdf:li>
+          <rdf:Description
+            apertrust:id="d241f92bc2909140"
+            apertrust:when="2026-12-18T13:16:34.097Z"
+            apertrust:counter="0"
+            apertrust:machine="9d8bccff"
+            apertrust:source="you">
+           <apertrust:entries>
+            <rdf:Seq>
+             <rdf:li>
+              <rdf:Description
+                apertrust:tool="exposure"
+                apertrust:toolVersion="3"
+                apertrust:kept="exposure"
+                control:exposure="1.096"/>
+             </rdf:li>
+            </rdf:Seq>
+           </apertrust:entries>
+          </rdf:Description>
+         </rdf:li>
+         <rdf:li>
+          <rdf:Description
+            apertrust:id="7cf16025b57b3cc2"
+            apertrust:when="2026-12-18T13:16:39.877Z"
+            apertrust:counter="0"
+            apertrust:machine="9d8bccff"
+            apertrust:source="auto">
+           <apertrust:entries>
+            <rdf:Seq>
+             <rdf:li>
+              <rdf:Description
+                apertrust:tool="dynamic_range"
+                apertrust:toolVersion="1"
+                apertrust:kept="agx_white_point"
+                control:agx_white_point="5.5856314"/>
+             </rdf:li>
+            </rdf:Seq>
+           </apertrust:entries>
+          </rdf:Description>
+         </rdf:li>
+         <rdf:li>
+          <rdf:Description
+            apertrust:id="2f9d9b306ba2780b"
+            apertrust:when="2026-12-18T13:16:41.711Z"
+            apertrust:counter="0"
+            apertrust:machine="9d8bccff"
+            apertrust:source="auto">
+           <apertrust:entries>
+            <rdf:Seq>
+             <rdf:li>
+              <rdf:Description
+                apertrust:tool="dynamic_range"
+                apertrust:toolVersion="1"
+                apertrust:kept="agx_white_point agx_black_point"
+                control:agx_white_point="5.5856314"
+                control:agx_black_point="-5.980355"/>
+             </rdf:li>
+            </rdf:Seq>
+           </apertrust:entries>
+          </rdf:Description>
+         </rdf:li>
+         <rdf:li>
+          <rdf:Description
+            apertrust:id="b4b20566d38a82cd"
+            apertrust:when="2026-12-18T13:16:57.282Z"
+            apertrust:counter="0"
+            apertrust:machine="9d8bccff"
+            apertrust:source="you">
+           <apertrust:entries>
+            <rdf:Seq>
+             <rdf:li>
+              <rdf:Description
+                apertrust:tool="tone_equalizer"
+                apertrust:toolVersion="2"
+                apertrust:enabled="true"/>
+             </rdf:li>
+            </rdf:Seq>
+           </apertrust:entries>
+          </rdf:Description>
+         </rdf:li>
+         <rdf:li>
+          <rdf:Description
+            apertrust:id="7626d4e638e49749"
+            apertrust:when="2026-12-18T13:17:00.464Z"
+            apertrust:counter="0"
+            apertrust:machine="9d8bccff"
+            apertrust:source="you">
+           <apertrust:entries>
+            <rdf:Seq>
+             <rdf:li>
+              <rdf:Description
+                apertrust:tool="tone_equalizer"
+                apertrust:toolVersion="2"
+                apertrust:enabled="true"
+                apertrust:kept="zone_shift zone_spread"
+                control:zone_shift="-2.979089"
+                control:zone_spread="0.8728878"/>
+             </rdf:li>
+            </rdf:Seq>
+           </apertrust:entries>
+          </rdf:Description>
+         </rdf:li>
+         <rdf:li>
+          <rdf:Description
+            apertrust:id="98d6cbdc54d79b82"
+            apertrust:when="2026-12-18T13:17:09.635Z"
+            apertrust:counter="0"
+            apertrust:machine="9d8bccff"
+            apertrust:source="you">
+           <apertrust:entries>
+            <rdf:Seq>
+             <rdf:li>
+              <rdf:Description
+                apertrust:tool="tone_equalizer"
+                apertrust:toolVersion="2"
+                apertrust:enabled="true"
+                apertrust:kept="ev_minus_8 ev_minus_7 ev_minus_6 ev_minus_5 ev_minus_4 ev_minus_3 ev_minus_2 zone_shift zone_spread"
+                control:ev_minus_8="-0"
+                control:ev_minus_7="0.04"
+                control:ev_minus_6="0.09"
+                control:ev_minus_5="0.09"
+                control:ev_minus_4="0.02"
+                control:ev_minus_3="0.01"
+                control:ev_minus_2="-0.01"
+                control:zone_shift="-2.979089"
+                control:zone_spread="0.8728878"/>
+             </rdf:li>
+            </rdf:Seq>
+           </apertrust:entries>
+          </rdf:Description>
+         </rdf:li>
+         <rdf:li>
+          <rdf:Description
+            apertrust:id="6696767e91ebcae8"
+            apertrust:when="2026-12-18T13:17:14.711Z"
+            apertrust:counter="0"
+            apertrust:machine="9d8bccff"
+            apertrust:source="you"
+            apertrust:noteMessage="history-preset">
+           <apertrust:noteArgs>
+            <rdf:Description
+              arg:name="Contrast tone curve | Soft"/>
+           </apertrust:noteArgs>
+           <apertrust:entries>
+            <rdf:Seq>
+             <rdf:li>
+              <rdf:Description
+                apertrust:tool="tone_equalizer"
+                apertrust:toolVersion="2"
+                apertrust:enabled="true"
+                control:ev_minus_8="-0.41666666"
+                control:ev_minus_7="-0.3888889"
+                control:ev_minus_6="-0.33333334"
+                control:ev_minus_5="-0.22222222"
+                control:ev_minus_4="0"
+                control:ev_minus_3="0.22222222"
+                control:ev_minus_2="0.33333334"
+                control:ev_minus_1="0.3888889"
+                control:ev_0="0.41666666"
+                control:curve_smoothing="0"
+                control:zone_shift="-1.57"
+                control:zone_spread="0"
+                control:brightness_from="rgb_euclidean_norm"
+                control:preserve_details="off"
+                control:smoothing_passes="1"
+                control:smoothing_size="5"
+                control:follow_edges="500"
+                control:zone_steps="0"/>
+             </rdf:li>
+            </rdf:Seq>
+           </apertrust:entries>
+          </rdf:Description>
+         </rdf:li>
+         <rdf:li>
+          <rdf:Description
+            apertrust:id="4031f914d3f7220d"
+            apertrust:when="2026-12-18T13:17:18.072Z"
+            apertrust:counter="0"
+            apertrust:machine="9d8bccff"
+            apertrust:source="you"
+            apertrust:noteMessage="history-preset">
+           <apertrust:noteArgs>
+            <rdf:Description
+              arg:name="Compress shadows and highlights | Soft"/>
+           </apertrust:noteArgs>
+           <apertrust:entries>
+            <rdf:Seq>
+             <rdf:li>
+              <rdf:Description
+                apertrust:tool="tone_equalizer"
+                apertrust:toolVersion="2"
+                apertrust:enabled="true"
+                control:ev_minus_8="0.25"
+                control:ev_minus_7="0.41666666"
+                control:ev_minus_6="0.41666666"
+                control:ev_minus_5="0.25"
+                control:ev_minus_4="0"
+                control:ev_minus_3="-0.25"
+                control:ev_minus_2="-0.41666666"
+                control:ev_minus_1="-0.41666666"
+                control:ev_0="-0.25"
+                control:curve_smoothing="0"
+                control:zone_shift="-1.57"
+                control:zone_spread="0"
+                control:brightness_from="rgb_euclidean_norm"
+                control:preserve_details="full"
+                control:smoothing_passes="1"
+                control:smoothing_size="5"
+                control:follow_edges="1"
+                control:zone_steps="0"/>
+             </rdf:li>
+            </rdf:Seq>
+           </apertrust:entries>
+          </rdf:Description>
+         </rdf:li>
+         <rdf:li>
+          <rdf:Description
+            apertrust:id="ca11c6c14dca8f40"
+            apertrust:when="2026-12-18T13:17:37.580Z"
+            apertrust:counter="0"
+            apertrust:machine="9d8bccff"
+            apertrust:source="you">
+           <apertrust:entries>
+            <rdf:Seq>
+             <rdf:li>
+              <rdf:Description
+                apertrust:tool="colour_balance"
+                apertrust:toolVersion="2"
+                apertrust:enabled="true"
+                apertrust:kept="contrast chroma"
+                control:contrast="10"
+                control:chroma="2.27"/>
+             </rdf:li>
+            </rdf:Seq>
+           </apertrust:entries>
+          </rdf:Description>
+         </rdf:li>
+         <rdf:li>
+          <rdf:Description
+            apertrust:id="cf49a46ff88d3f45"
+            apertrust:when="2026-12-18T13:17:40.580Z"
+            apertrust:counter="0"
+            apertrust:machine="9d8bccff"
+            apertrust:source="you">
+           <apertrust:entries>
+            <rdf:Seq>
+             <rdf:li>
+              <rdf:Description
+                apertrust:tool="colour_balance"
+                apertrust:toolVersion="2"
+                apertrust:enabled="true"
+                apertrust:kept="contrast chroma brightness"
+                control:contrast="10"
+                control:chroma="2.27"
+                control:brightness="10.12"/>
+             </rdf:li>
+            </rdf:Seq>
+           </apertrust:entries>
+          </rdf:Description>
+         </rdf:li>
+         <rdf:li>
+          <rdf:Description
+            apertrust:id="2eddac988e409a99"
+            apertrust:when="2026-12-18T13:17:44.716Z"
+            apertrust:counter="0"
+            apertrust:machine="9d8bccff"
+            apertrust:source="you">
+           <apertrust:entries>
+            <rdf:Seq>
+             <rdf:li>
+              <rdf:Description
+                apertrust:tool="colour_balance"
+                apertrust:toolVersion="2"
+                apertrust:enabled="true"
+                apertrust:kept="contrast chroma saturation brightness"
+                control:contrast="10"
+                control:chroma="2.27"
+                control:saturation="-3.52"
+                control:brightness="10.12"/>
+             </rdf:li>
+            </rdf:Seq>
+           </apertrust:entries>
+          </rdf:Description>
+         </rdf:li>
+         <rdf:li>
+          <rdf:Description
+            apertrust:id="4c7e150f971f58e0"
+            apertrust:when="2026-12-18T13:17:46.780Z"
+            apertrust:counter="0"
+            apertrust:machine="9d8bccff"
+            apertrust:source="you">
+           <apertrust:entries>
+            <rdf:Seq>
+             <rdf:li>
+              <rdf:Description
+                apertrust:tool="colour_balance"
+                apertrust:toolVersion="2"
+                apertrust:enabled="true"
+                apertrust:kept="vibrance contrast chroma saturation brightness"
+                control:vibrance="2.9"
+                control:contrast="10"
+                control:chroma="2.27"
+                control:saturation="-3.52"
+                control:brightness="10.12"/>
+             </rdf:li>
+            </rdf:Seq>
+           </apertrust:entries>
+          </rdf:Description>
+         </rdf:li>
+         <rdf:li>
+          <rdf:Description
+            apertrust:id="702e8708b1543157"
+            apertrust:when="2026-12-18T13:17:55.817Z"
+            apertrust:counter="0"
+            apertrust:machine="9d8bccff"
+            apertrust:source="you"
+            apertrust:noteMessage="history-preset">
+           <apertrust:noteArgs>
+            <rdf:Description
+              arg:name="Kodachrome 64 like"/>
+           </apertrust:noteArgs>
+           <apertrust:entries>
+            <rdf:Seq>
+             <rdf:li>
+              <rdf:Description
+                apertrust:tool="colour_equalizer"
+                apertrust:toolVersion="1"
+                apertrust:enabled="true"
+                control:red_hue="-2.2"
+                control:orange_hue="-17.56"
+                control:yellow_hue="-3.29"
+                control:green_hue="32.93"
+                control:cyan_hue="14.27"
+                control:blue_hue="6.59"
+                control:purple_hue="-7.68"
+                control:magenta_hue="0"
+                control:red_saturation="23.899994"
+                control:orange_saturation="3.7700043"
+                control:yellow_saturation="-17.61"
+                control:green_saturation="-16.349998"
+                control:cyan_saturation="-1.2600021"
+                control:blue_saturation="1.2599945"
+                control:purple_saturation="0"
+                control:magenta_saturation="13.839996"
+                control:red_lightness="-0.62999725"
+                control:orange_lightness="18.239998"
+                control:yellow_lightness="-19.5"
+                control:green_lightness="-23.899994"
+                control:cyan_lightness="-24.529999"
+                control:blue_lightness="3.7700043"
+                control:purple_lightness="-15.720001"
+                control:magenta_lightness="-13.840004"
+                control:range_shift="0"
+                control:white_point="1"
+                control:curve_smoothing="1"
+                control:follow_colour_areas="true"
+                control:hue_radius="1.5"
+                control:saturation_threshold="19.300001"
+                control:threshold_sharpness="-0.345"
+                control:effect_radius="19"/>
+             </rdf:li>
+            </rdf:Seq>
+           </apertrust:entries>
+          </rdf:Description>
+         </rdf:li>
+         <rdf:li>
+          <rdf:Description
+            apertrust:id="c039d4db47a58914"
+            apertrust:when="2026-12-18T13:17:59.555Z"
+            apertrust:counter="0"
+            apertrust:machine="9d8bccff"
+            apertrust:source="you"
+            apertrust:noteMessage="history-preset">
+           <apertrust:noteArgs>
+            <rdf:Description
+              arg:name="Kodak Portra 400 like"/>
+           </apertrust:noteArgs>
+           <apertrust:entries>
+            <rdf:Seq>
+             <rdf:li>
+              <rdf:Description
+                apertrust:tool="colour_equalizer"
+                apertrust:toolVersion="1"
+                apertrust:enabled="true"
+                control:red_hue="9.88"
+                control:orange_hue="-4.39"
+                control:yellow_hue="15.37"
+                control:green_hue="8.78"
+                control:cyan_hue="2.2"
+                control:blue_hue="-19.76"
+                control:purple_hue="-3.29"
+                control:magenta_hue="0"
+                control:red_saturation="6.920006"
+                control:orange_saturation="5.029999"
+                control:yellow_saturation="0"
+                control:green_saturation="0"
+                control:cyan_saturation="0"
+                control:blue_saturation="0"
+                control:purple_saturation="0"
+                control:magenta_saturation="0"
+                control:red_lightness="8.809998"
+                control:orange_lightness="6.2899933"
+                control:yellow_lightness="6.2899933"
+                control:green_lightness="-10.689995"
+                control:cyan_lightness="-10.689995"
+                control:blue_lightness="-10.059998"
+                control:purple_lightness="-1.8899994"
+                control:magenta_lightness="0"
+                control:range_shift="-23"
+                control:white_point="1"
+                control:curve_smoothing="1"
+                control:follow_colour_areas="true"
+                control:hue_radius="1.5"
+                control:saturation_threshold="19.9"
+                control:threshold_sharpness="-0.375"
+                control:effect_radius="1"/>
+             </rdf:li>
+            </rdf:Seq>
+           </apertrust:entries>
+          </rdf:Description>
+         </rdf:li>
+         <rdf:li>
+          <rdf:Description
+            apertrust:id="b6fafeba877df770"
+            apertrust:when="2026-12-18T13:18:01.430Z"
+            apertrust:counter="0"
+            apertrust:machine="9d8bccff"
+            apertrust:source="you">
+           <apertrust:entries>
+            <rdf:Seq>
+             <rdf:li>
+              <rdf:Description
+                apertrust:tool="colour_equalizer"
+                apertrust:toolVersion="1"/>
              </rdf:li>
             </rdf:Seq>
            </apertrust:entries>

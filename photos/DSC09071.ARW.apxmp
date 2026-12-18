@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Apertrust 0.0.0+1343~gc4547f2">
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Apertrust 0.0.0+2530~gad146fc">
  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   <rdf:Description rdf:about=""
     xmlns:apertrust="https://apertrust.org/ns/xmp/"
@@ -16,12 +16,12 @@
         apertrust:id="00000000"
         apertrust:number="0"
         apertrust:name=""
-        apertrust:end="ca1cde96d214285b">
+        apertrust:end="9151d3d083f99b2e">
        <apertrust:clocks>
         <rdf:Bag>
          <rdf:li>
           <rdf:Description
-            apertrust:when="2026-12-05T15:42:51.539Z"
+            apertrust:when="2026-12-18T13:43:01.848Z"
             apertrust:counter="0"
             apertrust:machine="9d8bccff"/>
          </rdf:li>
@@ -53,12 +53,12 @@
          <rdf:li>
           <rdf:Description
             apertrust:field="dc:creator"
-            apertrust:when="2026-12-05T15:27:49.620Z"
+            apertrust:when="2026-12-18T13:43:01.848Z"
             apertrust:counter="0"
             apertrust:machine="9d8bccff">
            <apertrust:value>
             <rdf:Seq>
-             <rdf:li>mino (Yannic)</rdf:li>
+             <rdf:li>Yannic Meyer (mino)</rdf:li>
             </rdf:Seq>
            </apertrust:value>
           </rdf:Description>
@@ -66,12 +66,12 @@
          <rdf:li>
           <rdf:Description
             apertrust:field="dc:rights"
-            apertrust:when="2026-12-05T15:27:49.620Z"
+            apertrust:when="2026-12-18T13:43:01.848Z"
             apertrust:counter="0"
             apertrust:machine="9d8bccff">
            <apertrust:value>
             <rdf:Alt>
-             <rdf:li xml:lang="x-default">© 2026 Yannic Meyer. Licensed under CC BY-SA 4.0.</rdf:li>
+             <rdf:li xml:lang="x-default">© 2026 Yannic Meyer (mino). Licensed under CC BY-SA 4.0.</rdf:li>
             </rdf:Alt>
            </apertrust:value>
           </rdf:Description>
@@ -222,7 +222,7 @@
              <rdf:li>
               <rdf:Description
                 apertrust:tool="white_balance"
-                apertrust:toolVersion="1"/>
+                apertrust:toolVersion="2"/>
              </rdf:li>
             </rdf:Seq>
            </apertrust:entries>
@@ -294,7 +294,7 @@
              <rdf:li>
               <rdf:Description
                 apertrust:tool="colour_calibration"
-                apertrust:toolVersion="1"/>
+                apertrust:toolVersion="2"/>
              </rdf:li>
             </rdf:Seq>
            </apertrust:entries>
@@ -332,7 +332,7 @@
              <rdf:li>
               <rdf:Description
                 apertrust:tool="colour_calibration"
-                apertrust:toolVersion="1"
+                apertrust:toolVersion="2"
                 apertrust:kept="light temperature"
                 control:light="black_body"
                 control:temperature="3700"/>
@@ -489,6 +489,35 @@
                 control:shadows_chroma="10"
                 control:highlights_hue="60"
                 control:highlights_chroma="5"/>
+             </rdf:li>
+            </rdf:Seq>
+           </apertrust:entries>
+          </rdf:Description>
+         </rdf:li>
+         <rdf:li>
+          <rdf:Description
+            apertrust:id="9151d3d083f99b2e"
+            apertrust:when="2026-12-18T13:43:01.848Z"
+            apertrust:counter="0"
+            apertrust:machine="9d8bccff"
+            apertrust:source="you">
+           <apertrust:entries>
+            <rdf:Seq>
+             <rdf:li>
+              <rdf:Description
+                apertrust:tool="tone_equalizer"
+                apertrust:toolVersion="2"
+                apertrust:enabled="true"
+                apertrust:kept="ev_minus_6 ev_minus_5 ev_minus_4 ev_minus_3 ev_minus_2 ev_minus_1 ev_0 zone_shift zone_spread"
+                control:ev_minus_6="1"
+                control:ev_minus_5="1.2"
+                control:ev_minus_4="0.9"
+                control:ev_minus_3="0.2"
+                control:ev_minus_2="-0.4"
+                control:ev_minus_1="-0.8"
+                control:ev_0="-1.4"
+                control:zone_shift="-0.8827851"
+                control:zone_spread="-0.119930476"/>
              </rdf:li>
             </rdf:Seq>
            </apertrust:entries>

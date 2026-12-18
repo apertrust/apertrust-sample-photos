@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Apertrust 0.0.0+1343~gc4547f2">
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Apertrust 0.0.0+2530~gad146fc">
  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   <rdf:Description rdf:about=""
     xmlns:apertrust="https://apertrust.org/ns/xmp/"
@@ -16,12 +16,12 @@
         apertrust:id="00000000"
         apertrust:number="0"
         apertrust:name=""
-        apertrust:end="a6cb7abc4baa9258">
+        apertrust:end="d30e2bc25eed5717">
        <apertrust:clocks>
         <rdf:Bag>
          <rdf:li>
           <rdf:Description
-            apertrust:when="2026-12-05T15:42:51.516Z"
+            apertrust:when="2026-12-18T13:20:24.563Z"
             apertrust:counter="0"
             apertrust:machine="9d8bccff"/>
          </rdf:li>
@@ -53,12 +53,12 @@
          <rdf:li>
           <rdf:Description
             apertrust:field="dc:creator"
-            apertrust:when="2026-12-05T15:27:49.645Z"
+            apertrust:when="2026-12-18T13:20:24.563Z"
             apertrust:counter="0"
             apertrust:machine="9d8bccff">
            <apertrust:value>
             <rdf:Seq>
-             <rdf:li>gopal (Gopal Nayar)</rdf:li>
+             <rdf:li>Gopal Bhaskaran (gopal)</rdf:li>
             </rdf:Seq>
            </apertrust:value>
           </rdf:Description>
@@ -66,12 +66,12 @@
          <rdf:li>
           <rdf:Description
             apertrust:field="dc:rights"
-            apertrust:when="2026-12-05T15:27:49.645Z"
+            apertrust:when="2026-12-18T13:20:24.563Z"
             apertrust:counter="0"
             apertrust:machine="9d8bccff">
            <apertrust:value>
             <rdf:Alt>
-             <rdf:li xml:lang="x-default">© 2023 Gopal Bhaskaran. Licensed under CC BY-SA 4.0.</rdf:li>
+             <rdf:li xml:lang="x-default">© 2023 Gopal Bhaskaran (gopal). Licensed under CC BY-SA 4.0.</rdf:li>
             </rdf:Alt>
            </apertrust:value>
           </rdf:Description>
@@ -222,7 +222,7 @@
              <rdf:li>
               <rdf:Description
                 apertrust:tool="white_balance"
-                apertrust:toolVersion="1"/>
+                apertrust:toolVersion="2"/>
              </rdf:li>
             </rdf:Seq>
            </apertrust:entries>
@@ -294,7 +294,7 @@
              <rdf:li>
               <rdf:Description
                 apertrust:tool="colour_calibration"
-                apertrust:toolVersion="1"/>
+                apertrust:toolVersion="2"/>
              </rdf:li>
             </rdf:Seq>
            </apertrust:entries>
@@ -431,6 +431,162 @@
                 apertrust:enabled="true"
                 apertrust:kept="brightness"
                 control:brightness="-0.15"/>
+             </rdf:li>
+            </rdf:Seq>
+           </apertrust:entries>
+          </rdf:Description>
+         </rdf:li>
+         <rdf:li>
+          <rdf:Description
+            apertrust:id="f65e97a41b71667e"
+            apertrust:when="2026-12-18T13:19:56.045Z"
+            apertrust:counter="0"
+            apertrust:machine="9d8bccff"
+            apertrust:source="you">
+           <apertrust:entries>
+            <rdf:Seq>
+             <rdf:li>
+              <rdf:Description
+                apertrust:tool="crop"
+                apertrust:toolVersion="1"
+                apertrust:enabled="true"
+                apertrust:kept="left right top bottom aspect_first_term aspect_second_term"
+                control:left="0"
+                control:right="21.549057"
+                control:top="21.549053"
+                control:bottom="0"
+                control:aspect_first_term="1"
+                control:aspect_second_term="0"/>
+             </rdf:li>
+            </rdf:Seq>
+           </apertrust:entries>
+          </rdf:Description>
+         </rdf:li>
+         <rdf:li>
+          <rdf:Description
+            apertrust:id="542eb2dfea02dc00"
+            apertrust:when="2026-12-18T13:20:04.433Z"
+            apertrust:counter="0"
+            apertrust:machine="9d8bccff"
+            apertrust:source="you">
+           <apertrust:entries>
+            <rdf:Seq>
+             <rdf:li>
+              <rdf:Description
+                apertrust:tool="crop"
+                apertrust:toolVersion="1"
+                apertrust:enabled="true"
+                apertrust:kept="left right top bottom aspect_first_term aspect_second_term"
+                control:left="13.16799"
+                control:right="8.381069"
+                control:top="0.5826101"
+                control:bottom="20.966446"
+                control:aspect_first_term="1"
+                control:aspect_second_term="0"/>
+             </rdf:li>
+            </rdf:Seq>
+           </apertrust:entries>
+          </rdf:Description>
+         </rdf:li>
+         <rdf:li>
+          <rdf:Description
+            apertrust:id="948f92314e2b53f9"
+            apertrust:when="2026-12-18T13:20:07.429Z"
+            apertrust:counter="0"
+            apertrust:machine="9d8bccff"
+            apertrust:source="you">
+           <apertrust:entries>
+            <rdf:Seq>
+             <rdf:li>
+              <rdf:Description
+                apertrust:tool="crop"
+                apertrust:toolVersion="1"
+                apertrust:enabled="true"
+                apertrust:kept="left right top bottom aspect_first_term aspect_second_term"
+                control:left="19.969194"
+                control:right="8.3810625"
+                control:top="7.3838143"
+                control:bottom="20.966446"
+                control:aspect_first_term="1"
+                control:aspect_second_term="0"/>
+             </rdf:li>
+            </rdf:Seq>
+           </apertrust:entries>
+          </rdf:Description>
+         </rdf:li>
+         <rdf:li>
+          <rdf:Description
+            apertrust:id="7275c4b303968cb7"
+            apertrust:when="2026-12-18T13:20:13.482Z"
+            apertrust:counter="0"
+            apertrust:machine="9d8bccff"
+            apertrust:source="you">
+           <apertrust:entries>
+            <rdf:Seq>
+             <rdf:li>
+              <rdf:Description
+                apertrust:tool="crop"
+                apertrust:toolVersion="1"
+                apertrust:enabled="true"
+                apertrust:kept="left right top bottom aspect_first_term aspect_second_term"
+                control:left="20.246956"
+                control:right="8.103293"
+                control:top="1.0593534"
+                control:bottom="27.290905"
+                control:aspect_first_term="1"
+                control:aspect_second_term="0"/>
+             </rdf:li>
+            </rdf:Seq>
+           </apertrust:entries>
+          </rdf:Description>
+         </rdf:li>
+         <rdf:li>
+          <rdf:Description
+            apertrust:id="d7b627a0a98e7476"
+            apertrust:when="2026-12-18T13:20:22.049Z"
+            apertrust:counter="0"
+            apertrust:machine="9d8bccff"
+            apertrust:source="you">
+           <apertrust:entries>
+            <rdf:Seq>
+             <rdf:li>
+              <rdf:Description
+                apertrust:tool="crop"
+                apertrust:toolVersion="1"
+                apertrust:enabled="true"
+                apertrust:kept="left right top bottom aspect_first_term aspect_second_term"
+                control:left="29.055191"
+                control:right="8.103287"
+                control:top="9.867571"
+                control:bottom="27.290905"
+                control:aspect_first_term="1"
+                control:aspect_second_term="0"/>
+             </rdf:li>
+            </rdf:Seq>
+           </apertrust:entries>
+          </rdf:Description>
+         </rdf:li>
+         <rdf:li>
+          <rdf:Description
+            apertrust:id="d30e2bc25eed5717"
+            apertrust:when="2026-12-18T13:20:24.563Z"
+            apertrust:counter="0"
+            apertrust:machine="9d8bccff"
+            apertrust:source="you">
+           <apertrust:entries>
+            <rdf:Seq>
+             <rdf:li>
+              <rdf:Description
+                apertrust:tool="crop"
+                apertrust:toolVersion="1"
+                apertrust:enabled="true"
+                apertrust:kept="left right top bottom aspect_first_term aspect_second_term"
+                control:left="24.7407"
+                control:right="12.417782"
+                control:top="5.690495"
+                control:bottom="31.46798"
+                control:aspect_first_term="1"
+                control:aspect_second_term="0"/>
              </rdf:li>
             </rdf:Seq>
            </apertrust:entries>
