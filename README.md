@@ -42,10 +42,10 @@ The rest of this repository is under CC BY-SA 4.0 as well.
 
 ## Releases
 
-A release, `photos-1` and on, is the set as one version of Apertrust and its Guide expect it. A released photo never changes: adding, removing or replacing one makes a new release.
+A release, `photos-1` and on, is the set as one version of Apertrust and its Guide expect it. Each version of Apertrust names the release its Help › Get Sample Photos… downloads by its number alone, and checks the zip against the release's `SHA256SUMS`, which `tools/release.sh` attaches beside it.
 
-Each version of Apertrust names the release its Help › Get Sample Photos… downloads, by its number and its zip's SHA-256, which `tools/release.sh` prints. A new release reaches Apertrust in a commit changing the two, once its edits look right in that build; an Apertrust already released keeps its own.
+A release can be published again under its number, its photos edited anew or one added, as long as every Apertrust naming it reads its sidecars. A set some Apertrust naming the release could no longer read gets the next number, which reaches Apertrust in a commit changing it, once its edits look right in that build; an Apertrust already released keeps its own.
 
-To make one, commit and push the change to `main`, then run `tools/release.sh photos-N` with the next number. It builds `dist/Apertrust-Sample-Photos-N.zip`, tags `main` and publishes the release with the zip attached (it needs `zip`, and `gh` signed in). `tools/release.sh photos-N --zip-only` only builds the zip.
+To make one, commit and push the change to `main`, then run `tools/release.sh photos-N` with the next number. It builds `dist/Apertrust-Sample-Photos-N.zip` and `dist/SHA256SUMS`, tags `main` and publishes the release with both attached (it needs `zip`, and `gh` signed in). `tools/release.sh photos-N --zip-only` only builds the zip.
 
 A photo joins the set only when its author stated CC0, CC BY or CC BY-SA in the post itself, and Apertrust decodes it.
