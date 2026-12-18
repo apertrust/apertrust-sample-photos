@@ -149,7 +149,7 @@
             <rdf:Seq>
              <rdf:li>
               <rdf:Description
-                apertrust:tool="rawprepare"
+                apertrust:tool="raw_black_white_point"
                 apertrust:toolVersion="1"/>
              </rdf:li>
             </rdf:Seq>
@@ -185,7 +185,7 @@
             <rdf:Seq>
              <rdf:li>
               <rdf:Description
-                apertrust:tool="colorin"
+                apertrust:tool="input_colour_profile"
                 apertrust:toolVersion="1"/>
              </rdf:li>
             </rdf:Seq>
@@ -203,7 +203,7 @@
             <rdf:Seq>
              <rdf:li>
               <rdf:Description
-                apertrust:tool="colorout"
+                apertrust:tool="output_colour_profile"
                 apertrust:toolVersion="1"/>
              </rdf:li>
             </rdf:Seq>
@@ -221,7 +221,7 @@
             <rdf:Seq>
              <rdf:li>
               <rdf:Description
-                apertrust:tool="temperature"
+                apertrust:tool="white_balance"
                 apertrust:toolVersion="1"/>
              </rdf:li>
             </rdf:Seq>
@@ -239,7 +239,7 @@
             <rdf:Seq>
              <rdf:li>
               <rdf:Description
-                apertrust:tool="highlights"
+                apertrust:tool="highlight_reconstruction"
                 apertrust:toolVersion="1"/>
              </rdf:li>
             </rdf:Seq>
@@ -257,7 +257,7 @@
             <rdf:Seq>
              <rdf:li>
               <rdf:Description
-                apertrust:tool="flip"
+                apertrust:tool="orientation"
                 apertrust:toolVersion="1"/>
              </rdf:li>
             </rdf:Seq>
@@ -293,7 +293,7 @@
             <rdf:Seq>
              <rdf:li>
               <rdf:Description
-                apertrust:tool="channelmixerrgb"
+                apertrust:tool="colour_calibration"
                 apertrust:toolVersion="1"/>
              </rdf:li>
             </rdf:Seq>
@@ -311,7 +311,7 @@
             <rdf:Seq>
              <rdf:li>
               <rdf:Description
-                apertrust:tool="agx"
+                apertrust:tool="dynamic_range"
                 apertrust:toolVersion="1"/>
              </rdf:li>
             </rdf:Seq>
@@ -353,15 +353,15 @@
             <rdf:Seq>
              <rdf:li>
               <rdf:Description
-                apertrust:tool="toneequal"
+                apertrust:tool="tone_equalizer"
                 apertrust:toolVersion="2"
                 apertrust:enabled="true"
-                apertrust:kept="shadows midtones highlights whites speculars"
-                control:shadows="0.2"
-                control:midtones="0.25"
-                control:highlights="-0.1"
-                control:whites="-0.3"
-                control:speculars="-0.6"/>
+                apertrust:kept="ev_minus_4 ev_minus_3 ev_minus_2 ev_minus_1 ev_0"
+                control:ev_minus_4="0.2"
+                control:ev_minus_3="0.25"
+                control:ev_minus_2="-0.1"
+                control:ev_minus_1="-0.3"
+                control:ev_0="-0.6"/>
              </rdf:li>
             </rdf:Seq>
            </apertrust:entries>
@@ -380,12 +380,12 @@
             <rdf:Seq>
              <rdf:li>
               <rdf:Description
-                apertrust:tool="colorequal"
+                apertrust:tool="colour_equalizer"
                 apertrust:toolVersion="1"
                 apertrust:enabled="true"
-                apertrust:kept="hue_orange sat_red"
-                control:hue_orange="8"
-                control:sat_red="-8"/>
+                apertrust:kept="orange_hue red_saturation"
+                control:orange_hue="8"
+                control:red_saturation="-8"/>
              </rdf:li>
             </rdf:Seq>
            </apertrust:entries>
@@ -404,16 +404,16 @@
             <rdf:Seq>
              <rdf:li>
               <rdf:Description
-                apertrust:tool="toneequal"
+                apertrust:tool="tone_equalizer"
                 apertrust:toolVersion="2"
                 apertrust:enabled="true"
-                apertrust:kept="blacks shadows midtones highlights whites speculars"
-                control:blacks="0.2"
-                control:shadows="0.45"
-                control:midtones="0.45"
-                control:highlights="-0.3"
-                control:whites="-0.3"
-                control:speculars="-0.6"/>
+                apertrust:kept="ev_minus_5 ev_minus_4 ev_minus_3 ev_minus_2 ev_minus_1 ev_0"
+                control:ev_minus_5="0.2"
+                control:ev_minus_4="0.45"
+                control:ev_minus_3="0.45"
+                control:ev_minus_2="-0.3"
+                control:ev_minus_1="-0.3"
+                control:ev_0="-0.6"/>
              </rdf:li>
             </rdf:Seq>
            </apertrust:entries>
@@ -432,13 +432,13 @@
             <rdf:Seq>
              <rdf:li>
               <rdf:Description
-                apertrust:tool="colorbalancergb"
+                apertrust:tool="colour_balance"
                 apertrust:toolVersion="2"
                 apertrust:enabled="true"
-                apertrust:kept="contrast highlights_h highlights_c"
+                apertrust:kept="contrast highlights_hue highlights_chroma"
                 control:contrast="-8"
-                control:highlights_h="55"
-                control:highlights_c="8"/>
+                control:highlights_hue="55"
+                control:highlights_chroma="8"/>
              </rdf:li>
             </rdf:Seq>
            </apertrust:entries>
@@ -457,7 +457,7 @@
             <rdf:Seq>
              <rdf:li>
               <rdf:Description
-                apertrust:tool="vignette"
+                apertrust:tool="vignetting"
                 apertrust:toolVersion="2"
                 apertrust:enabled="true"
                 apertrust:kept="brightness"
